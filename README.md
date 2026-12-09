@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/0044-wildcard-matching) |
 | [0231-power-of-two](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/0231-power-of-two) |
 ## Array
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/0044-wildcard-matching) |
 | [0115-distinct-subsequences](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/0115-distinct-subsequences) |
 | [0152-maximum-product-subarray](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/0198-house-robber) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/0044-wildcard-matching) |
 | [0115-distinct-subsequences](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/0115-distinct-subsequences) |
 | [0940-distinct-subsequences-ii](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/0940-distinct-subsequences-ii) |
 | [1143-longest-common-subsequence](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/1143-longest-common-subsequence) |
@@ -221,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/0044-wildcard-matching) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/tejaax/Leetcode-DSA-Challenge/tree/master/2091-removing-minimum-and-maximum-from-array) |
 ## Longest Common Subsequence
